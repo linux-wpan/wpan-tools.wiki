@@ -3,9 +3,9 @@
 On this page we list all the items we normally have in our head, in small text files on our hard drives or scribbled on a piece of paper next to our keyboards. :-) Only high level items are listed here, the details can be found in the linked GitHub issues which we use for tracking.
 
 ### wpan-tools (userspaces configuration utilities)
-* Implement llsec kernel interface and expose it to the wpan-tools commandline ([#2](../../issues/2))
-* Include some basic socket example with wpan-tools to help people using linux-wpan with and without 6LoWPAN ([#3](../../issues/3))
-* wpan-ping: adjust maximal packet length automatically based on given configuration (address size, crypto, etc) ([#4](../../issues/4))
+* Implement llsec kernel interface and expose it to the wpan-tools commandline ([#2](../issues/2))
+* Include some basic socket example with wpan-tools to help people using linux-wpan with and without 6LoWPAN ([#3](../issues/3))
+* wpan-ping: adjust maximal packet length automatically based on given configuration (address size, crypto, etc) ([#4](../issues/4))
 
 ### linux-wpan (Linux kernel implementation)
 * missing features in nl802154, crypto etc.
