@@ -17,16 +17,17 @@ On this page we list all the items we normally have in our head, in small text f
 * Bring XBee out of tree driver into mainline ([#1](../../../linux-wpan/issues/1))
 * Bring ADF7242 driver into mainline ([#2](../../../linux-wpan/issues/2))
 * Change the cc2520 driver to xmit_async ([#3](../../../linux-wpan/issues/3))
+* Update atusb driver to latest ieee802154_ops ([#4](../../../linux-wpan/issues/4))
 
 **6LoWPAN:**
+* Add support for Generic Header Compression (RFC7400) ([#5](../../../linux-wpan/issues/5), [#6](../../../linux-wpan/issues/6), [#7](../../../linux-wpan/issues/7)
 * Support ieee802154 short addresses for 6LoWPAN
 * RFC6775
-* Add support for Generic Header Compression (RFC7400)
 
 ### Misc
 * On the 6LoWPAN side we need a configuration interface for all kind of compressions options (IPHC, NHC). A userspace utility is also needed for this and should not be bundled with wpan-tools as it should be generic for all kind of 6LoWPAN adaptation layers.
 * Support for raven usb stick inside ATUSB firwmare
-* Add support for xmit_async and other features in ATUSB firmware
+* Add support for cca and csma and other features in ATUSB firmware
 * Develop proof of concept for 802.15.4e hardware enabled ATUSB firmware
 * Develop firmware for CC2531 usb stick comparable to the ATUSB firmware
 
