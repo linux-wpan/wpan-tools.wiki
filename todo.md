@@ -9,7 +9,6 @@ On this page we list all the items we normally have in our head, in small text f
 
 ### linux-wpan (Linux kernel implementation)
 **ieee802154:**
-* missing features in nl802154, crypto etc.
 * new frame parsing style in mac802154 and ieee802154 based on mac80211 frame parsing design.
 * remove cb context from dev_hard_header and introduce generic header generation functions like header_ops. Here too, crypto need to be done at first.
 * devicetree extended addr setting, draft is here ieee802154: add usual way to get extended address via device tree
@@ -26,6 +25,9 @@ On this page we list all the items we normally have in our head, in small text f
 ### Misc
 * On the 6LoWPAN side we need a configuration interface for all kind of compressions options (IPHC, NHC). A userspace utility is also needed for this and should not be bundled with wpan-tools as it should be generic for all kind of 6LoWPAN adaptation layers.
 * Support for raven usb stick inside ATUSB firwmare
+* Add support for xmit_async and other features in ATUSB firmware
+* Develop proof of concept for 802.15.4e hardware enabled ATUSB firmware
+* Develop firmware for CC2531 usb stick comparable to the ATUSB firmware
 
 ### Interoperability
 * Develop test cases for interop with RIOT
@@ -33,6 +35,6 @@ On this page we list all the items we normally have in our head, in small text f
 
 ### External projects we might interface with
 * systemd: add basic functionality for nl802154 and 6lowpan setup in systemd-networkd
-* network-manager
-* connman
+* network-manager: add basic functionality for nl802154 and 6lowpan setup if needed
+* connman: add basic functionality for nl802154 and 6lowpan setup if needed
 * unstrung: RPL implementation. Figure out needs and agree on an interface
