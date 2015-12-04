@@ -8,7 +8,7 @@ On this page we list all the items we normally have in our head, in small text f
 * wpan-ping: adjust maximal packet length automatically based on given configuration (address size, crypto, etc) ([#4](../issues/4))
 
 ### linux-wpan (Linux kernel implementation)
-ieee802154:
+**ieee802154:**
 * missing features in nl802154, crypto etc.
 * new frame parsing style in mac802154 and ieee802154 based on mac80211 frame parsing design.
 * remove cb context from dev_hard_header and introduce generic header generation functions like header_ops. Here too, crypto need to be done at first.
@@ -18,7 +18,7 @@ ieee802154:
 * Bring XBee out of tree driver into mainline.
 * Change the cc2520 driver to xmit_async
 
-6LoWPAN:
+**6LoWPAN:**
 * Support ieee802154 short addresses for 6LoWPAN
 * RFC6775
 * RFC7400
