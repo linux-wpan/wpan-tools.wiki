@@ -20,7 +20,7 @@ On this page we list all the items we normally have in our head, in small text f
 * Update atusb driver to latest ieee802154_ops ([#4](../../../linux-wpan/issues/4))
 
 **6LoWPAN:**
-* Add support for Generic Header Compression (RFC7400) ([#5](../../../linux-wpan/issues/5), [#6](../../../linux-wpan/issues/6), [#7](../../../linux-wpan/issues/7)
+* Add support for Generic Header Compression (RFC7400) ([#5](../../../linux-wpan/issues/5), [#6](../../../linux-wpan/issues/6), [#7](../../../linux-wpan/issues/7), [#8](../../../linux-wpan/issues/8))
 * Support ieee802154 short addresses for 6LoWPAN
 * RFC6775
 
