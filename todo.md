@@ -1,9 +1,9 @@
 # Project wide todo list
 
-On this page we list all the items we normally have in our head, in small text files on our hard drives or scribbled on a piece of paper next to our keyboards. :) Where possible we link to GitHub issues for tracking these.
+On this page we list all the items we normally have in our head, in small text files on our hard drives or scribbled on a piece of paper next to our keyboards. :-) Only high level items are listed here, the details can be found in the linked GitHub issues whcih we use for tracking.
 
 ### wpan-tools (userspaces configuration utilities)
-* Implement llsec kernel interface and expose it to the wpan-tools commandline. Alex has some patches for this HERE but we need to work on the commandline interface.
+* Implement llsec kernel interface and expose it to the wpan-tools commandline.
 * Include some basic socket example with wpan-tools to help people using linux-wpan with and without 6LoWPAN.
 * wpan-ping: adjust maximal packet length automatically based on given configuration (address size, crypto, etc)
 
@@ -14,6 +14,7 @@ On this page we list all the items we normally have in our head, in small text f
 * devicetree extended addr setting, draft is here ieee802154: add usual way to get extended address via device tree
 * cleanup/fix 802.15.4 af raw/dgram socket code. We should use bluetooth socket code as example.
 * In wireless exists a "station dump", we need something similar "node dump" with all neighbour nodes and their last LQI value, addresses, etc. information.
+* Bring XBee out of tree driver into mainline.
 
 ### Misc
 * On the 6LoWPAN side we need a configuration interface for all kind of compressions options (IPHC, NHC). A userspace utility is also needed for this and should not be bundled with wpan-tools as it should be generic for all kind of 6LoWPAN adaptation layers.
