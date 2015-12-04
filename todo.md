@@ -25,6 +25,7 @@ On this page we list all the items we normally have in our head, in small text f
 
 ### Misc
 * On the 6LoWPAN side we need a configuration interface for all kind of compressions options (IPHC, NHC). A userspace utility is also needed for this and should not be bundled with wpan-tools as it should be generic for all kind of 6LoWPAN adaptation layers.
+* Support for raven usb stick inside ATUSB firwmare
 
 ### Interoperability
 * Develop test cases for interop with RIOT
