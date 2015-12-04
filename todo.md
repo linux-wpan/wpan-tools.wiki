@@ -9,10 +9,10 @@ On this page we list all the items we normally have in our head, in small text f
 
 ### linux-wpan (Linux kernel implementation)
 **ieee802154:**
-* new frame parsing style in mac802154 and ieee802154 based on mac80211 frame parsing design.
-* remove cb context from dev_hard_header and introduce generic header generation functions like header_ops. Here too, crypto need to be done at first.
-* devicetree extended addr setting, draft is here ieee802154: add usual way to get extended address via device tree
-* cleanup/fix 802.15.4 af raw/dgram socket code. We should use bluetooth socket code as example.
+* New frame parsing style in mac802154 and ieee802154 based on mac80211 frame parsing design.
+* Remove cb context from dev_hard_header and introduce generic header generation functions like header_ops. Here too, crypto need to be done at first.
+* Devicetree extended addr setting, draft is here ieee802154: add usual way to get extended address via device tree
+* Cleanup/fix 802.15.4 af raw/dgram socket code. We should use bluetooth socket code as example.
 * In wireless exists a "station dump", we need something similar "node dump" with all neighbour nodes and their last LQI value, addresses, etc. information.
 * Bring XBee out of tree driver into mainline.
 * Bring ADF7242 driver into mainline.
