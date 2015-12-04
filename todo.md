@@ -3,13 +3,6 @@
 On this page we list all the items we normally have in our head, in small text files on our hard drives or scribbled on a piece of paper next to our keyboards. :) Where possible we link to GitHub issues for tracking these.
 
 ### wpan-tools (userspaces configuration utilities)
-There is a lot of missing features for enum definition to some string definition in iwpan which can be lookup in 802.15.4 standard:
-* channel/page to frequency
-* cca modes/opts
-* etc
-
-Missing features which wireless has and wpan not. Since we based our implementation on wireless we should sync "good patches" from wireless branch.
-* Whatever you want and find
 
 ### linux-wpan (Linux kernel implementation)
 * missing features in nl802154, crypto etc.
