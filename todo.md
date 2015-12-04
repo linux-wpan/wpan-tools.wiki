@@ -16,8 +16,10 @@ ieee802154:
 * cleanup/fix 802.15.4 af raw/dgram socket code. We should use bluetooth socket code as example.
 * In wireless exists a "station dump", we need something similar "node dump" with all neighbour nodes and their last LQI value, addresses, etc. information.
 * Bring XBee out of tree driver into mainline.
+* Change the cc2520 driver to xmit_async
 
 6LoWPAN:
+* Support ieee802154 short addresses for 6LoWPAN
 * RFC6775
 * RFC7400
 
