@@ -15,9 +15,15 @@ On this page we list all the items we normally have in our head, in small text f
 * cleanup/fix 802.15.4 af raw/dgram socket code. We should use bluetooth socket code as example.
 * In wireless exists a "station dump", we need something similar "node dump" with all neighbour nodes and their last LQI value, addresses, etc. information.
 * Bring XBee out of tree driver into mainline.
+* RFC6775
+* RFC7400
 
 ### Misc
 * On the 6LoWPAN side we need a configuration interface for all kind of compressions options (IPHC, NHC). A userspace utility is also needed for this and should not be bundled with wpan-tools as it should be generic for all kind of 6LoWPAN adaptation layers.
+
+### Interoperability
+* Develop test cases for interop with RIOT
+* Develop test cases for interop with Contiki
 
 ### External projects we might interface with
 * systemd: add basic functionality for nl802154 and 6lowpan setup in systemd-networkd
