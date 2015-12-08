@@ -6,7 +6,7 @@ On this page we list all the items we normally have in our head, in small text f
 * Implement llsec kernel interface and expose it to the wpan-tools commandline ([#2](../issues/2))
 * Include some basic socket example with wpan-tools to help people using linux-wpan with and without 6LoWPAN ([#3](../issues/3))
 * wpan-ping: adjust maximal packet length automatically based on given configuration (address size, crypto, etc) ([#4](../issues/4))
-* PAN coordinator daemon to handle associated nodes, leases and configuration (depends on MAC command support in the kernel)
+* PAN coordinator daemon to handle associated nodes, leases and configuration (depends on MAC command support in the kernel) ([#5](../issues/5))
 
 ### linux-wpan (Linux kernel implementation)
 **ieee802154:**
@@ -19,10 +19,10 @@ On this page we list all the items we normally have in our head, in small text f
 * Bring ADF7242 driver into mainline ([#2](../../../linux-wpan/issues/2))
 * Change the cc2520 driver to xmit_async ([#3](../../../linux-wpan/issues/3))
 * Update atusb driver to latest ieee802154_ops ([#4](../../../linux-wpan/issues/4))
-* Support for beacon frames
-* Support for MAC command frames
-* Allow a node to scan for available PAN's
-* Allow a node to act as PAN coordinator
+* Support for beacon frames ([#11](../../../linux-wpan/issues/11))
+* Support for MAC command frames ([#12](../../../linux-wpan/issues/12))
+* Allow a node to scan for available PAN's ([#13](../../../linux-wpan/issues/13))
+* Allow a node to act as PAN coordinator ([#14](../../../linux-wpan/issues/14))
 
 **6LoWPAN:**
 * Add support for Generic Header Compression (RFC7400) ([#5](../../../linux-wpan/issues/5), [#6](../../../linux-wpan/issues/6), [#7](../../../linux-wpan/issues/7), [#8](../../../linux-wpan/issues/8))
