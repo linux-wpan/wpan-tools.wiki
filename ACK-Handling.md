@@ -22,3 +22,10 @@ Transceivers **with** hardware support for ACK handling:
 * Xbee
 
 Transceivers **without** hardware support for ACK handling:
+* None we are aware of right now
+
+### Software Situation
+RIOT:
+* NETOPT_AUTOACK as setting for link layer ack's
+* If the hardware has AUTOACK enabled the ack request bit will be set for outgoing data frames. (sys/net/gnrc/application_layer/zep/gnrc_zep.c:886 as well as drivers/at86rf2xx/at86rf2xx_netdev.c:50)
+* No handling for ack request for MAC command frame found (do they actually have MAC command frame support?)
