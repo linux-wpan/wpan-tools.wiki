@@ -1,6 +1,10 @@
-IEEE 802.15.4 has a mandatory feature for ACK's on L2 in a tight time frame. ACKs are only needed for data and command frames and not beacon or ack frames. Many transceiver implement this ACK handling as automated task in the hardware which can be enabled.
+IEEE 802.15.4 has a mandatory feature for ACK's on L2 in a tight time frame. ACKs are only needed for data and command frames and not beacon or ack frames. Many transceivers implement this ACK handling as automated task in the hardware which can be enabled.
 
-
+IEEE 802.15.4-2011 section 5.1.6.4 (page 44ff)
+* Beacon frame must have ack request bit 0
+* Ack frame must have ack request bit 0
+* Broadcast frame must have ack request bit 0
+* Data and MAC frames can have ack request bit 0 or 1. If set to 1 the receiving node **must** send an ack back.
 
 Transceivers **with** hardware support for ACK handling:
 * at86rf212
