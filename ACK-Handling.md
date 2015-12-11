@@ -26,7 +26,8 @@ Transceivers **without** hardware support for ACK handling:
 
 ### Software Situation
 RIOT:
-* NETOPT_AUTOACK as setting for link layer ack's
+* NETOPT_AUTOACK as setting for link layer ack's and it should be enabled by default
 * If the hardware has AUTOACK enabled the ack request bit will be set for outgoing data frames. (sys/net/gnrc/application_layer/zep/gnrc_zep.c:886 as well as drivers/at86rf2xx/at86rf2xx_netdev.c:50)
 * No handling for ack request for MAC command frame found (do they actually have MAC command frame support?)
 * Only the at86rf2xx and kw2xrf driver seem to handle the  NETOPT_AUTOACK configuration option
+* From talking with a RIOt developer I got the info that it should be enabled in any case if NETOPT_AUTOACK is set
