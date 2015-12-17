@@ -31,3 +31,8 @@ RIOT:
 * No handling for ack request for MAC command frame found (do they actually have MAC command frame support?)
 * Only the at86rf2xx and kw2xrf driver seem to handle the  NETOPT_AUTOACK configuration option
 * From talking with a RIOt developer I got the info that it should be enabled in any case if NETOPT_AUTOACK is set
+
+Contiki:
+* If the ack_required field is set depends on the configuration options PACKETBUF_ATTR_MAC_ACK and/or PACKETBUF_ATTR_RELIABLE
+* If ACKs are required is depending on the networking stack you choose and various configuration options.
+* If you want to be sure that ACKs are required you can set it in your app before sending. (examples/ipv6/native-border-router/border-router-rdc.c)
