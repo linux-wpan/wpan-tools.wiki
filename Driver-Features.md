@@ -5,7 +5,7 @@ This feature matrix gives an overview of the different capabilities of the avail
 |adf7242     | adf7242   | Yes     | No      | SPI or PMOD | ???           | Loadable firmware |
 |at86rf212   | at86rf230 | Yes     | ???     | SPI         | ???           |        |
 |at86rf212b  | at86rf230 | Yes     | ???     | SPI         | ???           |        |
-|at86rf215   | ----      |???      | ???     | SPI         | ???           |        |
+|at86rf215   | ----      |???      | ???     | SPI         | ???           | IEEE 802.15.4g |
 |at86rf230   | ???       | Yes     | No      | SPI         | ???           |        |
 |at86rf231   | at86rf230 | Yes     | No      | SPI         | ???           |        |
 |at86rf233   | at86rf230 | Yes     | ???     | SPI         | ???           |        |
