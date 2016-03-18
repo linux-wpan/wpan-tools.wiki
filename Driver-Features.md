@@ -15,6 +15,6 @@ This feature matrix gives an overview of the different capabilities of the avail
 |cc2520      | cc2520    | Yes     | No      | SPI         | No???         |        |
 |cc2531      | ----      | Yes     | No      | USB         | ???           |        |
 |mrf24j40    | mrf24j40  | Yes     | ???     | SPI         | ???           |        |
-|RZUSBstick  | atusb     | Yes     | ???     | USB         | ???           |        |
+|RZUSBstick  | atusb     | Yes     | ???     | USB         | ???           | Experimental atusb firmware needed       |
 |Xbee        | ----      | Yes     | No      | Serial      | ???           | Hardmac|
 
