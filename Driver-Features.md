@@ -10,11 +10,11 @@ This feature matrix gives an overview of the different capabilities of the avail
 |at86rf231   | at86rf230 | Yes     | No      | SPI         | ???           |        |
 |at86rf233   | at86rf230 | Yes     | ???     | SPI         | ???           |        |
 |atusb       | atusb     | Yes     | No      | USB         | ???           |Open source firmware |
-|ca-821x     | ----      | Yes     | ???     | ???         | ???           | HardMAC |
+|[ca-821x](http://www.cascoda.com/products/ca-821x/)     | ----      | Yes     | ???     | ???         | ???           | HardMAC |
 |cc2420      | ----      | Yes     | ???     | SPI         | ???           |        |
 |cc2520      | cc2520    | Yes     | No      | SPI         | No???         |        |
 |cc2531      | ----      | Yes     | No      | USB         | ???           |        |
 |mrf24j40    | mrf24j40  | Yes     | ???     | SPI         | ???           |        |
-|RZUSBstick  | atusb     | Yes     | ???     | USB         | ???           | Experimental atusb firmware needed       |
+|RZUSBstick  | atusb     | Yes     | No      | USB         | ???           | Experimental atusb firmware needed       |
 |Xbee        | ----      | Yes     | No      | Serial      | ???           | Hardmac|
 
