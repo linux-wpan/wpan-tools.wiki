@@ -9,12 +9,11 @@ This feature matrix gives an overview of the different capabilities of the avail
 |[at86rf230](http://www.atmel.com/images/doc5131.pdf)| ? | Yes | No | SPI | Yes | | Yes | No | No | No |
 |[at86rf231](http://www.atmel.com/devices/at86rf231.aspx)| at86rf230 | Yes | No | SPI | Yes | | Yes | Yes | No | No |
 |[at86rf233](http://www.atmel.com/devices/at86rf233.aspx)| at86rf230 | Yes | No | SPI | Yes | | Yes | Yes | Yes | No |
-|[atusb](http://downloads.qi-hardware.com/people/werner/wpan/web/) | atusb     | Yes     | No      | USB         | ?           |Open source firmware | | | |
+|[atusb](http://downloads.qi-hardware.com/people/werner/wpan/web/) | atusb | Yes | No | USB | ? | Open source firmware | Yes | Yes | No | No |
 |[ca-821x](http://www.cascoda.com/products/ca-821x/)| ----| Yes | No | ? | ? | HardMAC | Yes | Yes | No | No |
 |cc2420      | ----      | Yes     | ?     | SPI         | ?           |        | | | |
 |cc2520      | cc2520    | Yes     | No      | SPI         | No?         |        | | | |
 |cc2531      | ----      | Yes     | No      | USB         | ?           |        | | | |
 |mrf24j40    | mrf24j40  | Yes     | ?     | SPI         | ?           |        | | | |
-|RZUSBstick  | atusb     | Yes     | No      | USB         | ?           | Experimental atusb firmware needed       | | | |
+|RZUSBstick  | atusb | Yes | No | USB | ? | Experimental atusb firmware needed | Yes | No | No | No|
 |Xbee        | ----      | Yes     | No      | Serial      | ?           | Hardmac| | | |
-
