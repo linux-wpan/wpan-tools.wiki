@@ -14,6 +14,6 @@ This feature matrix gives an overview of the different capabilities of the avail
 |[cc2420](http://www.ti.com/product/CC2420) | ---- | Yes | No | SPI | ? | | Yes | No | No | No |
 |[cc2520](http://www.ti.com/product/CC2520) | cc2520 | Yes | No | SPI | ? | | Yes | ? | No | No |
 |[cc2531](http://www.ti.com/product/CC2531) | ---- | Yes | No | USB | ? | | Yes | ? | No | No |
-|mrf24j40    | mrf24j40  | Yes     | ?     | SPI         | ?           |        | | | |
-|RZUSBstick  | atusb | Yes | No | USB | ? | Experimental atusb firmware needed | Yes | No | No | No|
+|[mrf24j40](https://www.microchip.com/wwwproducts/en/MRF24J40) | mrf24j40 | Yes | No | SPI | Yes | | Yes | ? | No | No |
+|[RZUSBstick](http://www.atmel.com/tools/RZUSBSTICK.aspx) | atusb | Yes | No | USB | ? | Experimental atusb firmware needed | Yes | No | No | No|
 |Xbee        | ----      | Yes     | No      | Serial      | ?           | Hardmac| | | |
