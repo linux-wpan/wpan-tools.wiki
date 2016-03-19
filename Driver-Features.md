@@ -16,4 +16,4 @@ This feature matrix gives an overview of the different capabilities of the avail
 |[cc2531](http://www.ti.com/product/CC2531) | ---- | Yes | No | USB | ? | | Yes | ? | No | No |
 |[mrf24j40](https://www.microchip.com/wwwproducts/en/MRF24J40) | mrf24j40 | Yes | No | SPI | Yes | | Yes | ? | No | No |
 |[RZUSBstick](http://www.atmel.com/tools/RZUSBSTICK.aspx) | atusb | Yes | No | USB | ? | Experimental atusb firmware needed | Yes | No | No | No|
-|Xbee        | ----      | Yes     | No      | Serial      | ?           | Hardmac| | | |
+|[Xbee(-PRO) 802.15.4](http://www.digi.com/products/xbee-rf-solutions/modules/xbee-series1-module) | ---- | Yes |No | Serial | Yes | Hardmac (AT or API mode)| | | |
