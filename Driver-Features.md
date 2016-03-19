@@ -3,7 +3,7 @@ This feature matrix gives an overview of the different capabilities of the avail
 |Transceiver | Driver    | 2.4 GHz | Sub GHz | Interface   | ARET handling | Extras | IEEE 802.15.4-2003 | IEEE 802.15.4-2006 | IEEE 802.15.4-2011 |IEEE 802.15.4g |
 |------------|-----------|---------|---------|-------------|---------------|--------|--------------------|----------------------|--------------------|---------------|
 |[adf7242](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/low-power-rf-transceivers/adf7242.html)| adf7242 | Yes | No | SPI or PMOD | ? | Loadable firmware | ? | Yes | No | No |
-|at86rf212   | at86rf230 | Yes     | ?     | SPI         | ?           |        | | | |
+|[at86rf212](http://www.atmel.com/images/doc8168.pdf) | at86rf230 | No | Yes | SPI | Yes | IEEE 802.15.4c-2009 | Yes | Yes | No | No |
 |[at86rf212b](http://www.atmel.com/devices/at86rf212b.aspx) | at86rf230 | No | Yes | SPI | Yes | | Yes | Yes | Yes | No |
 |at86rf215   | ----      |???      | ?     | SPI         | ?           | IEEE 802.15.4g | | | |
 |at86rf230   | ???       | Yes     | No      | SPI         | ?           |        | | | |
