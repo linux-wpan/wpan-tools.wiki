@@ -1,4 +1,4 @@
-# Project wide todo list
+# Project wide Todo list
 
 On this page we list all the items we normally have in our head, in small text files on our hard drives or scribbled on a piece of paper next to our keyboards. :-) Only high level items are listed here, the details can be found in the linked GitHub issues which we use for tracking.
 
@@ -10,16 +10,16 @@ On this page we list all the items we normally have in our head, in small text f
 ### linux-wpan (Linux kernel implementation)
 **Kernel drivers:**
 * Remove cb context from dev_hard_header and introduce generic header generation functions like header_ops. Here too, crypto need to be done at first.
-* Devicetree extended addr setting, draft is here ieee802154: add usual way to get extended address via device tree
+* Devicetree extended addr setting, draft is here ieee802154: add usual way to get extended address via device tree ([#21](../../linux-wpan/issues/21))
 * Bring XBee out of tree driver into mainline ([#1](../../linux-wpan/issues/1))
 * Change the cc2520 driver to xmit_async ([#3](../../linux-wpan/issues/3))
 * Update atusb driver to latest ieee802154_ops ([#4](../../linux-wpan/issues/4))
 * Write driver for Decawave DWM1000 module ([#16](../../linux-wpan/issues/16))
 * Investigate if running the TIMAC firmware on the cc2531 and cc26xx chips exposes a useful interface that can be used to write a softmac or hardmac kernel driver for it.
-* Work on a generic USB and serial protocol and driver using the Service Access Point (SAP) API defined by the 802.15.4 spec as a starting point. This has the potential to be our Host Controller Interface and could be implmented in all kind of firmwares or even RTOS like RIOT, Contiki or Zephyr.
+* Work on a generic USB and serial protocol and driver using the Service Access Point (SAP) API defined by the 802.15.4 spec as a starting point. This has the potential to be our Host Controller Interface and could be implemented in all kind of firmwares or even RTOS like RIOT, Contiki or Zephyr.
 
 **Kernel 802.15.4 socket interface:**
-* Cleanup/fix 802.15.4 af raw/dgram socket code. We should use bluetooth socket code as example.
+* Cleanup/fix 802.15.4 af raw/dgram socket code. We should use bluetooth socket code as example. ([#20](../../linux-wpan/issues/20), [#24](../../linux-wpan/issues/24))
 * Implement the 15.4 ethertype (RFC7973)
 
 **Kernel 802.15.4 SoftMAC layer:**
@@ -36,6 +36,7 @@ On this page we list all the items we normally have in our head, in small text f
 * Add support for Generic Header Compression (RFC7400) ([#6](../../linux-wpan/issues/6), [#7](../../linux-wpan/issues/7), [#8](../../linux-wpan/issues/8))
 * Support ieee802154 short addresses for 6LoWPAN
 * RFC6775
+* Move rx handling into generic 6LoWPAN [#17](../../linux-wpan/issues/17))
 
 ### Misc
 * On the 6LoWPAN side we need a configuration interface for all kind of compressions options (IPHC, NHC). A userspace utility is also needed for this and should not be bundled with wpan-tools as it should be generic for all kind of 6LoWPAN adaptation layers.
@@ -43,6 +44,10 @@ On this page we list all the items we normally have in our head, in small text f
 * Develop firmware for CC2531 usb stick comparable to the ATUSB firmware
 * Research potential for IEEE 802.15.4e support inside Linux and work on a proof of concept ([#9](../../linux-wpan/issues/9), [#10](../../linux-wpan/issues/10))
 * Scapy-com for unit testing and fuzzing
+* Implement rfkill support ([#15](../../linux-wpan/issues/15))
+* Implement led trigger support. An initial patch was done by Hydrazine, but progress stalled.
+* Cleanup return codes in stack ([#18](../../linux-wpan/issues/18)
+* Improve our fragmentation handling ([#25](../../linux-wpan/issues/25), [#27](../../linux-wpan/issues/27)
 
 ### Interoperability
 * Develop test cases for interop with RIOT
