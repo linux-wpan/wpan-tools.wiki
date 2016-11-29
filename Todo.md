@@ -30,13 +30,13 @@ On this page we list all the items we normally have in our head, in small text f
 * Allow a node to act as PAN coordinator ([#14](../../linux-wpan/issues/14))
 
 **Kernel 802.15.4 netlink userspace interface:**
-* In wireless exists a "station dump", we need something similar "node dump" with all neighbour nodes and their last LQI value, addresses, etc. information.  ([#5](../issues/6))
+* In wireless exists a "station dump", we need something similar "node dump" with all neighbour nodes and their last LQI value, addresses, etc. information.  ([#6](../issues/6))
 
 **Kernel 6LoWPAN implementation:**
 * Add support for Generic Header Compression (RFC7400) ([#6](../../linux-wpan/issues/6), [#7](../../linux-wpan/issues/7), [#8](../../linux-wpan/issues/8))
 * Support ieee802154 short addresses for 6LoWPAN
 * RFC6775
-* Move rx handling into generic 6LoWPAN [#17](../../linux-wpan/issues/17))
+* Move rx handling into generic 6LoWPAN ([#17](../../linux-wpan/issues/17))
 
 ### Misc
 * On the 6LoWPAN side we need a configuration interface for all kind of compressions options (IPHC, NHC). A userspace utility is also needed for this and should not be bundled with wpan-tools as it should be generic for all kind of 6LoWPAN adaptation layers.
