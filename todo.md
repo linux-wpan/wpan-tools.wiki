@@ -4,7 +4,6 @@ On this page we list all the items we normally have in our head, in small text f
 
 ### wpan-tools (userspaces configuration utilities)
 * Implement llsec kernel interface and expose it to the wpan-tools commandline ([#2](../issues/2))
-* Include some basic socket example with wpan-tools to help people using linux-wpan with and without 6LoWPAN ([#3](../issues/3))
 * wpan-ping: adjust maximal packet length automatically based on given configuration (address size, crypto, etc) ([#4](../issues/4))
 * PAN coordinator daemon to handle associated nodes, leases and configuration (depends on MAC command support in the kernel) ([#5](../issues/5))
 
