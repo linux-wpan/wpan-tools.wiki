@@ -46,8 +46,8 @@ On this page we list all the items we normally have in our head, in small text f
 * Scapy-com for unit testing and fuzzing
 * Implement rfkill support ([#15](../../linux-wpan/issues/15))
 * Implement led trigger support. An initial patch was done by Hydrazine, but progress stalled.
-* Cleanup return codes in stack ([#18](../../linux-wpan/issues/18)
-* Improve our fragmentation handling ([#25](../../linux-wpan/issues/25), [#27](../../linux-wpan/issues/27)
+* Cleanup return codes in stack ([#18](../../linux-wpan/issues/18))
+* Improve our fragmentation handling ([#25](../../linux-wpan/issues/25), [#27](../../linux-wpan/issues/27))
 
 ### Interoperability
 * Develop test cases for interop with RIOT
