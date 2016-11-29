@@ -38,7 +38,7 @@ On this page we list all the items we normally have in our head, in small text f
 * Develop test cases for interop with Contiki
 
 ### External projects we might interface with
-* systemd: add basic functionality for nl802154 and 6lowpan setup in systemd-networkd
-* network-manager: add basic functionality for nl802154 and 6lowpan setup if needed
-* connman: add basic functionality for nl802154 and 6lowpan setup if needed
+* systemd: add basic functionality for nl802154 and 6lowpan setup in systemd-networkd 
+* network-manager: add basic functionality for nl802154 and 6lowpan setup if needed  ([#22](../../linux-wpan/issues/22))
+* connman: add basic functionality for nl802154 and 6lowpan setup if needed ([#23](../../linux-wpan/issues/23))
 * unstrung: RPL implementation. Figure out needs and agree on an interface
