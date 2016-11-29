@@ -28,6 +28,8 @@ On this page we list all the items we normally have in our head, in small text f
 * Support for MAC command frames ([#12](../../linux-wpan/issues/12))
 * Allow a node to scan for available PAN's ([#13](../../linux-wpan/issues/13))
 * Allow a node to act as PAN coordinator ([#14](../../linux-wpan/issues/14))
+* Improve support for HardMAC drivers
+* Implement support for bigger frames (> 127 byte) defined in IEEE 802.15.4g
 
 **Kernel 802.15.4 netlink userspace interface:**
 * In wireless exists a "station dump", we need something similar "node dump" with all neighbour nodes and their last LQI value, addresses, etc. information.  ([#6](../issues/6))
