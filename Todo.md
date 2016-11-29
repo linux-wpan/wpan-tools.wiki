@@ -8,21 +8,27 @@ On this page we list all the items we normally have in our head, in small text f
 * PAN coordinator daemon to handle associated nodes, leases and configuration (depends on MAC command support in the kernel) ([#5](../issues/5))
 
 ### linux-wpan (Linux kernel implementation)
-**ieee802154:**
-* New frame parsing style in mac802154 and ieee802154 based on mac80211 frame parsing design.
+** Kernel drivers:**
 * Remove cb context from dev_hard_header and introduce generic header generation functions like header_ops. Here too, crypto need to be done at first.
 * Devicetree extended addr setting, draft is here ieee802154: add usual way to get extended address via device tree
-* Cleanup/fix 802.15.4 af raw/dgram socket code. We should use bluetooth socket code as example.
-* In wireless exists a "station dump", we need something similar "node dump" with all neighbour nodes and their last LQI value, addresses, etc. information.
 * Bring XBee out of tree driver into mainline ([#1](../../linux-wpan/issues/1))
 * Change the cc2520 driver to xmit_async ([#3](../../linux-wpan/issues/3))
 * Update atusb driver to latest ieee802154_ops ([#4](../../linux-wpan/issues/4))
+
+**Kernel 802.15.4 socket interface:**
+* Cleanup/fix 802.15.4 af raw/dgram socket code. We should use bluetooth socket code as example.
+
+**Kernel 802.15.4 SoftMAC layer:**
+* New frame parsing style in mac802154 and ieee802154 based on mac80211 frame parsing design.
 * Support for beacon frames ([#11](../../linux-wpan/issues/11))
 * Support for MAC command frames ([#12](../../linux-wpan/issues/12))
 * Allow a node to scan for available PAN's ([#13](../../linux-wpan/issues/13))
 * Allow a node to act as PAN coordinator ([#14](../../linux-wpan/issues/14))
 
-**6LoWPAN:**
+**Kernel 802.15.4 netlink userspace interface:**
+* In wireless exists a "station dump", we need something similar "node dump" with all neighbour nodes and their last LQI value, addresses, etc. information.
+
+**Kernel 6LoWPAN implementation:**
 * Add support for Generic Header Compression (RFC7400) ([#6](../../linux-wpan/issues/6), [#7](../../linux-wpan/issues/7), [#8](../../linux-wpan/issues/8))
 * Support ieee802154 short addresses for 6LoWPAN
 * RFC6775
@@ -38,7 +44,7 @@ On this page we list all the items we normally have in our head, in small text f
 * Develop test cases for interop with Contiki
 
 ### External projects we might interface with
-* systemd: add basic functionality for nl802154 and 6lowpan setup in systemd-networkd 
-* network-manager: add basic functionality for nl802154 and 6lowpan setup if needed  ([#22](../../linux-wpan/issues/22))
-* connman: add basic functionality for nl802154 and 6lowpan setup if needed ([#23](../../linux-wpan/issues/23))
-* unstrung: RPL implementation. Figure out needs and agree on an interface
+* systemd: add basic functionality for nl802154 and 6LoWPAN setup in systemd-networkd 
+* network-manager: add basic functionality for nl802154 and 6LoWPAN setup if needed  ([#22](../../linux-wpan/issues/22))
+* connman: add basic functionality for nl802154 and 6LoWPAN setup if needed ([#23](../../linux-wpan/issues/23))
+* unstrung: RPL implementation.
