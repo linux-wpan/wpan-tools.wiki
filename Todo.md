@@ -20,7 +20,7 @@ On this page we list all the items we normally have in our head, in small text f
 
 **Kernel 802.15.4 socket interface:**
 * Cleanup/fix 802.15.4 af raw/dgram socket code. ([#20](../../linux-wpan/issues/20), [#24](../../linux-wpan/issues/24))
-* Implement the 15.4 ethertype (RFC7973)
+* Implement the 15.4 ethertype (RFC7973) (Stefan is working on it)
 
 **Kernel 802.15.4 SoftMAC layer:**
 * New frame parsing style in mac802154 and ieee802154 based on mac80211 frame parsing design.
@@ -32,13 +32,17 @@ On this page we list all the items we normally have in our head, in small text f
 * Implement support for bigger frames (> 127 byte) defined in IEEE 802.15.4g
 
 **Kernel 802.15.4 netlink userspace interface:**
-* In wireless exists a "station dump", we need something similar "node dump" with all neighbour nodes and their last LQI value, addresses, etc. information.  ([#6](../issues/6))
+* In wireless exists a "station dump", we need something similar "node dump" with all neighbour nodes and their last LQI value, addresses, etc. information.  ([#6](../issues/6)) (Alexander is working on it)
 
 **Kernel 6LoWPAN implementation:**
-* Add support for Generic Header Compression (RFC7400) ([#6](../../linux-wpan/issues/6), [#7](../../linux-wpan/issues/7), [#8](../../linux-wpan/issues/8))
+* Add support for Generic Header Compression (RFC7400) ([#6](../../linux-wpan/issues/6), [#7](../../linux-wpan/issues/7), [#8](../../linux-wpan/issues/8)) (Stefan is working on it)
 * Support ieee802154 short addresses for 6LoWPAN
 * Finish up the RFC6775 implementation.
 * Move rx handling into generic 6LoWPAN ([#17](../../linux-wpan/issues/17))
+
+**General networking stack**
+* L2_PKTINFO for SOCK_RAW/SOCK_DGRAM IPv6 sockets (Alexander is working on it)
+* iptable 6lowpan handling which can also deal with some L2 infos like short and extended L2 addresses
 
 ### Misc
 * On the 6LoWPAN side we need a configuration interface for all kind of compressions options (IPHC, NHC). A userspace utility is also needed for this and should not be bundled with wpan-tools as it should be generic for all kind of 6LoWPAN adaptation layers.
