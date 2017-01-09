@@ -5,7 +5,7 @@ This feature matrix gives an overview of the different capabilities of the avail
 |[adf7242](http://www.analog.com/en/products/rf-microwave/integrated-transceivers-transmitters-receivers/low-power-rf-transceivers/adf7242.html)| adf7242 | Yes | No | SPI or PMOD | Yes | Loadable firmware | ? | Yes | No | No |
 |[at86rf212](http://www.atmel.com/images/doc8168.pdf) | at86rf230 | No | Yes | SPI | Yes | IEEE 802.15.4c-2009 | Yes | Yes | No | No |
 |[at86rf212b](http://www.atmel.com/devices/at86rf212b.aspx) | at86rf230 | No | Yes | SPI | Yes | | Yes | Yes | Yes | No |
-|[at86rf215](http://www.atmel.com/devices/at86rf215.aspx)| ----      | Yes | Yes | SPI | Yes | Dual transceiver | | | Yes | Yes |
+|[at86rf215](http://www.atmel.com/devices/at86rf215.aspx)| ----      | Yes | Yes | SPI + LVDS| Yes | Dual transceiver | | | Yes | Yes |
 |[at86rf230](http://www.atmel.com/images/doc5131.pdf)| ? | Yes | No | SPI | Yes | | Yes | No | No | No |
 |[at86rf231](http://www.atmel.com/devices/at86rf231.aspx)| at86rf230 | Yes | No | SPI | Yes | | Yes | Yes | No | No |
 |[at86rf233](http://www.atmel.com/devices/at86rf233.aspx)| at86rf230 | Yes | No | SPI | Yes | | Yes | Yes | Yes | No |
