@@ -12,7 +12,7 @@ This feature matrix gives an overview of the different capabilities of the avail
 |[atusb](http://downloads.qi-hardware.com/people/werner/wpan/web/) | atusb | Yes | No | USB | Yes | Open source firmware | Yes | Yes | No | No |
 |[ca-821x](http://www.cascoda.com/products/ca-821x/)| ----| Yes | No | SPI | Yes | HardMAC | Yes | Yes | No | No |
 |[cc2420](http://www.ti.com/product/CC2420) | ---- | Yes | No | SPI | No | | Yes | No | No | No |
-|[cc2520](http://www.ti.com/product/CC2520) | cc2520 | Yes | No | SPI | ? | | Yes | Yes | No | No |
+|[cc2520](http://www.ti.com/product/CC2520) | cc2520 | Yes | No | SPI | No | | Yes | Yes | No | No |
 |[cc2531](http://www.ti.com/product/CC2531) | ---- | Yes | No | USB | ? | | Yes | Yes | No | No |
 |[mrf24j40](https://www.microchip.com/wwwproducts/en/MRF24J40) | mrf24j40 | Yes | No | SPI | Yes | | Yes | ? | No | No |
 |[RZUSBstick](http://www.atmel.com/tools/RZUSBSTICK.aspx) | atusb | Yes | No | USB | ? | Experimental atusb firmware needed | Yes | No | No | No|
