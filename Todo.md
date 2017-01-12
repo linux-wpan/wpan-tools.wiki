@@ -46,7 +46,7 @@ On this page we list all the items we normally have in our head, in small text f
 
 ### Misc
 * On the 6LoWPAN side we need a configuration interface for all kind of compressions options (IPHC, NHC). A userspace utility is also needed for this and should not be bundled with wpan-tools as it should be generic for all kind of 6LoWPAN adaptation layers.
-* Support for raven usb stick inside ATUSB firwmare (code is done, awaits v0.3 release of the atusb firmware)
+* ~~Support for raven usb stick inside ATUSB firwmare (code is done, awaits v0.3 release of the atusb firmware)~~
 * Develop firmware for CC2531 usb stick comparable to the ATUSB firmware
 * Research potential for IEEE 802.15.4e support inside Linux and work on a proof of concept ([#9](../../linux-wpan/issues/9), [#10](../../linux-wpan/issues/10))
 * Scapy-com for unit testing and fuzzing
